@@ -1,7 +1,8 @@
 ---
 title: Fangyi Zhu | NLP & AI Agents
 author: Fangyi Zhu
-shortbio: Graduate Student at Fudan University · Natural Language Processing
+shortbio: Graduate Student · Fudan University
+research-focus: Natural Language Processing & AI Agents
 description-meta: Fangyi Zhu is a graduate student at Fudan University working on natural language processing, AI agents, and agent memory.
 og-url: https://drifting12345.github.io/
 email: zhufangyi_0117@163.com

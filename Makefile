@@ -6,6 +6,7 @@ website:
          --output=website/index.html \
          --template=pandoc/template.html4 \
          --css=style.css \
+         --section-divs \
          --toc \
          --toc-depth=1 \
          --resource-path=. \

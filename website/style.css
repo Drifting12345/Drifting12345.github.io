@@ -1,23 +1,19 @@
 :root {
   color-scheme: light;
-  --bg: #fff;
-  --text: #273244;
-  --heading: #172238;
+  --bg: #ffffff;
+  --text: #344054;
+  --heading: #172438;
   --muted: #667085;
   --link: #245fc5;
-  --border: #e5eaf0;
+  --border: #e5eaf1;
+  --soft: #f5f8fd;
 }
 
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-padding-top: 2rem;
-}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 2rem; }
 
 body {
-  max-width: 56rem;
+  max-width: 58rem;
   margin: 0 auto;
   padding: 4.5rem 2rem 2rem;
   background: var(--bg);
@@ -35,28 +31,31 @@ a {
   text-decoration: none;
   text-underline-offset: 0.2em;
 }
-
-a:hover {
-  text-decoration: underline;
-}
-
+a:hover { text-decoration: underline; }
 a:focus-visible {
   outline: 2px solid var(--link);
   outline-offset: 4px;
-  border-radius: 2px;
+  border-radius: 3px;
 }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--heading);
+  color: white;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }
 
 header {
   display: flex;
   align-items: center;
   gap: 2rem;
+  padding-bottom: 2rem;
 }
-
-header aside {
-  flex: 1;
-  min-width: 0;
-}
-
+header aside { flex: 1; min-width: 0; }
 header img {
   flex: 0 0 auto;
   width: 8rem;
@@ -64,173 +63,126 @@ header img {
   border-radius: 50%;
   object-fit: cover;
 }
-
 header h1 {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.7rem;
   color: var(--heading);
-  font-size: clamp(2rem, 5vw, 2.65rem);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
   font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.035em;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
 }
-
-header h2 {
-  margin: 0 0 1rem;
-  color: var(--muted);
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.7;
-}
-
-header p {
-  margin: 0.4rem 0;
-  font-size: 0.95rem;
-}
-
-header code {
-  font-family: inherit;
-  font-size: inherit;
-}
-
-.icons {
+header p { margin: 0; }
+.position { color: var(--heading); font-size: 1.1rem; }
+.research-focus { margin-top: 0.25rem; color: var(--muted); }
+.location { margin-top: 0.35rem; color: var(--muted); }
+.contact-links {
   display: flex;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 0.75rem;
-  font-size: 1.25rem;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.35rem;
 }
-
-nav {
-  margin-top: 2.25rem;
-  padding: 0 0 1.1rem;
-  border-bottom: 1px solid var(--border);
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--heading);
+  font-size: 0.95rem;
+  font-weight: 500;
 }
+.contact-link:hover {
+  border-color: #bbcce8;
+  background: var(--soft);
+  color: var(--link);
+  text-decoration: none;
+}
+.contact-email { color: var(--muted); }
 
+nav { border-bottom: 1px solid var(--border); padding-bottom: 1.1rem; }
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem 1.75rem;
+  gap: 0.5rem 1.8rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
+nav a { color: var(--muted); font-size: 0.95rem; }
+nav a:hover { color: var(--link); }
 
-nav a {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-nav a:hover {
-  color: var(--link);
-}
-
-main {
-  padding-top: 0.25rem;
-}
-
+main > section.level1 { padding: 2.5rem 0; }
+main > section.level1 + section.level1 { border-top: 1px solid var(--border); }
 main h1 {
-  margin: 2.75rem 0 1rem;
+  margin: 0 0 1.25rem;
   color: var(--heading);
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 650;
   line-height: 1.4;
   letter-spacing: -0.015em;
 }
-
 main h2 {
-  margin: 1.75rem 0 0.55rem;
+  margin: 0 0 0.65rem;
   color: var(--heading);
-  font-size: 1.06rem;
+  font-size: 1.1rem;
   font-weight: 650;
-  line-height: 1.55;
+  line-height: 1.5;
 }
+main h2 a { color: var(--heading); }
+main h2 a:hover { color: var(--link); }
+main h3 { font-size: 1rem; }
+main p { margin: 0 0 0.85rem; }
+main p:last-child { margin-bottom: 0; }
+main strong { color: var(--heading); font-weight: 600; }
+main em { color: var(--muted); }
+main ul, main ol { padding-left: 1.35rem; }
+main section.level2 + section.level2 { margin-top: 2rem; }
 
-main h2 a {
-  color: var(--heading);
+#selected-work > section.level2 + section.level2 {
+  margin-top: 1.75rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
 }
+#selected-work > section.level2 > p:last-child,
+#publications > section.level2 > p:last-child {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+#education {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+}
+#education > h1 { grid-column: 1 / -1; }
+#education > section.level2 { margin-top: 0; }
+#education > section.level2 > p { color: var(--muted); }
 
-main h2 a:hover {
-  color: var(--link);
-}
-
-main h3 {
-  font-size: 1rem;
-}
-
-main p {
-  margin: 0 0 0.9rem;
-}
-
-main strong {
-  color: var(--heading);
-  font-weight: 600;
-}
-
-main em {
-  color: var(--muted);
-}
-
-main ul,
-main ol {
-  padding-left: 1.35rem;
-}
-
-.paper {
-  margin-bottom: 1.5rem;
-}
-
-.paper h3 {
-  margin: 0 0 0.35rem;
-}
-
-.authors {
-  color: var(--muted);
-}
-
-.files {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-}
+.paper { margin-bottom: 1.5rem; }
+.paper h3 { margin: 0 0 0.35rem; }
+.authors { color: var(--muted); }
+.files { display: flex; flex-wrap: wrap; gap: 0.85rem; }
 
 footer {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.5rem 1.5rem;
-  margin-top: 3.5rem;
   padding-top: 1.2rem;
   border-top: 1px solid var(--border);
   color: var(--muted);
   font-size: 0.875rem;
 }
-
-.lastupdate {
-  color: var(--muted);
-}
+.lastupdate { color: var(--muted); }
 
 @media (max-width: 600px) {
-  body {
-    padding: 2.5rem 1.25rem 1.5rem;
-  }
-
-  header {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 1.25rem;
-  }
-
-  header img {
-    width: 6rem;
-    height: 6rem;
-  }
-
-  nav ul {
-    gap: 0.5rem 1.25rem;
-  }
-
-  main h1 {
-    margin-top: 2.25rem;
-  }
+  body { padding: 2.5rem 1.25rem 1.5rem; }
+  header { align-items: flex-start; flex-direction: column; gap: 1.25rem; }
+  header img { width: 6rem; height: 6rem; }
+  .position { font-size: 1rem; }
+  nav ul { gap: 0.5rem 1.25rem; }
+  main > section.level1 { padding: 2rem 0; }
+  #education { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  #education > h1 { margin-bottom: 0; }
 }
