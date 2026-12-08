@@ -88,7 +88,7 @@
       <div class="contact-links">
         $for(email)$
         $if(clickable-email)$
-        <a class="contact-link" href="mailto:$email$" aria-label="Email $author$">Email</a>
+        <a class="contact-email" href="mailto:$email$">$email$</a>
         $else$
         <span class="contact-email">$email$</span>
         $endif$
