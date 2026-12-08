@@ -1,196 +1,57 @@
 ---
-title: Basicpage template
-author: ZHU FANGYI
-shortbio: Graduate student at Fudan University focusing on Natural Language Processing, with a bachelor’s degree in Artificial Intelligence from Chongqing University.
-description-meta: Short bio for meta-data
-og-url: https://Drifting12345.github.io
-location: Location, office
+title: Fangyi Zhu | NLP & AI Agents
+author: Fangyi Zhu
+shortbio: Graduate Student at Fudan University · Natural Language Processing
+description-meta: Fangyi Zhu is a graduate student at Fudan University working on natural language processing, AI agents, and agent memory.
+og-url: https://drifting12345.github.io/
 email: zhufangyi_0117@163.com
-clickable-email: false
-picture: img/profile.png
-picture-round: false
+clickable-email: true
 side-by-side: true
-disable-dark-mode: false
-pronouns: Pronouns
-og-picture: https://basicpage.github.io/img/profile.png
-orcid: 0000-0000-0000-0000
-dblp: https://dblp.org/
-scholar: https://scholar.google.com/
-hal: https://hal.science/
-mastodon: https://lipn.info
+disable-dark-mode: true
 github: Drifting12345
-gitlab: gitlab
-bitbucket: bitbucket.com
-bluesky: https://bsky.app/
-linkedin: https://www.linkedin.com
-footer: >-
-  Based on the
-  [basicpage template](https://github.com/basicpage/basicpage.github.io),
-  made to be easy to use! 🎓
+footer: Built with [Basicpage](https://github.com/basicpage/basicpage.github.io).
 ---
 
-> [!NOTE]
-> This website is an example of what one can get with the `basicpage` template
-> designed for easy-to-create personal academic page.
-> You are only required to know a little bit of Markdown to get started!
-> Just follow the README of the
-> [Github repository](https://github.com/basicpage/basicpage.github.io).
+# About
 
-Here you would write a longer presentation of yourself and your research
-interest, or anything you want really.
+I am a graduate student at **Fudan University**, focusing on **Natural Language Processing**. I received my bachelor's degree in **Artificial Intelligence** from **Chongqing University**.
 
-You have the power of Markdown, powered by Pandoc to let you do what you want.
-- Unordered lists.
-- *Italic*.
-- **Bold**.
-- Key display: <kbd>Ctrl</kbd> + <kbd>S</kbd>.
-- Sublists.
-  1. Ordered if one wants.
-  2. And so on…
+My recent work spans agent memory, knowledge-grounded role-playing, and training data for computer-use agents. I am interested in building AI agents that can retain useful context, stay grounded in knowledge, and interact with digital environments.
 
-> [!TIP]
-> The way this page is structured is only a suggestion, and you are basically
-> free to customise everything however you want. For the more advanced
-> customisation you might need to now very basic CSS and/or HTML, but that's it
-> because we do not rely on any heavy machinery.
+# Selected Work
+
+## [LLMwiki4rolePlay](https://github.com/Drifting12345/LLMwiki4rolePlay)
+
+An open-source project that turns novels into incrementally updated **Obsidian knowledge graphs** for AI role-playing. It combines character-specific knowledge boundaries, graph-based retrieval, and separate stores for story knowledge and conversational memory to support character-consistent interactions.
+
+[GitHub](https://github.com/Drifting12345/LLMwiki4rolePlay)
+
+## [Sage S2.1 Flash](https://internlm.github.io/Sage-S2.1-Flash/)
+
+**Model training contribution · Computer-use agents (CUA)**
+
+I contributed to the training of **Sage S2.1 Flash (书生-S2.1 Flash)**, a scientific multimodal agent model from Shanghai AI Laboratory. My primary responsibility was constructing training data for **computer-use agents (CUA)**.
+
+[Project](https://internlm.github.io/Sage-S2.1-Flash/) · [Model](https://huggingface.co/internlm/Sage-S2.1-Flash)
 
 # Publications
 
-This template provide JSON or Yaml parsers to handle data representing
-publications to put them in the nice following shape.
+## [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564)
 
-## Conference papers
+Yuyang Hu, Shichun Liu, Yanwei Yue, Guibin Zhang, Boyang Liu, **Fangyi Zhu**, et al.
 
-``` json {.paper}
-"title": "Towards automatic academic pages 2",
-"authors": "Templato Urnehm, U. N. Owen, Wan Morotter",
-"venue": "Principles of Awesomeness (PAW)",
-"year": "2024",
-"url": "https://basicpage.github.io"
-```
+*arXiv preprint, 2025*
 
-``` json {.paper}
-"title": "Towards automatic academic pages",
-"authors": "Templato Urnehm, U. N. Owen",
-"awards": "Automatic Award",
-"venue": "Principles of Awesomeness (PAW)",
-"year": "2023",
-"url": "https://basicpage.github.io",
-"files": [
-  { "text": "Paper", "type": "pdf", "src": "foo.pdf" },
-  { "text": "Bibtex", "type": "bib", "src": "foo.bib" },
-  { "text": "Formalisation", "type": "code", "src": "foo.v" }
-]
-```
+A survey of agent memory organized around its forms, functions, and dynamics, with an overview of evaluation benchmarks, open-source frameworks, and future research directions.
 
-## Journal papers
-
-``` yaml {.paper}
-title: Yet another yaml parser 3
-authors: Templato Urnehm
-awards:
-  - Yet another "Yet another" award
-  - Never-ending Work Award
-venue: Proceedings of Nihilism
-year: 2029
-url: https://basicpage.github.io
-files:
-  - text: Paper
-    type: pdf
-    scr: foo.pdf
-  - text: Bibtex
-    type: bib
-    src: foo.bib
-```
-
-``` yaml {.papers}
-papers:
-  - title: Yet another yaml parser 2
-    authors: Templato Urnehm
-    venue: Proceedings of Nihilism
-    year: 2027
-    files:
-      - text: Paper
-        type: pdf
-        scr: foo.pdf
-      - text: Bibtex
-        type: bib
-        src: foo.bib
-  - title: Yet another yaml parser
-    authors: Templato Urnehm
-    awards: Yet another "Yet another" award
-    venue: Proceedings of Nihilism
-    year: 2025
-    files:
-      - text: Paper
-        type: pdf
-        scr: foo.pdf
-      - text: Bibtex
-        type: bib
-        src: foo.bib
-      - text: Some link
-        type: link
-        src: fake.link.xyz
-      - text: Repo
-        type: git
-        src: github.com
-```
-
-``` json {.paper}
-"title": "How to tame your wagon",
-"authors": "Templato Urnehm",
-"venue": "Journal of Automatic Rejection (JAR)",
-"year": "2022"
-```
-
-## Drafts
-
-``` json {.paper}
-"title": "TBD",
-"authors": "TBD",
-"awards": [
-  "Best Draft Award",
-  "Test-of-time Award for works which just never leave the draft stage"
-],
-"files": [
-  { "text": "🐱 video", "type": "video", "src": "foo.mov" },
-  { "text": "Poem", "type": "txt", "src": "foo.txt" },
-  { "text": "My picture", "type": "img", "src": "img/profile.png" },
-  { "text": "💣", "type": "zip", "src": "foo.zip" },
-  { "text": "Slides", "type": "slides", "src": "foo.key" },
-  { "text": "Some random file", "src": "foo.rand" }
-]
-```
-
-## Talks
-
-``` json {.papers}
-{
-  "title": "Talk 1",
-  "authors": "Templato Urnehm",
-  "venue": "My room"
-},
-{
-  "title": "Secret talk",
-  "authors": "Templato Urnehm",
-  "year": "1990"
-},
-{
-  "title": "Talk 3",
-  "authors": "Templato Urnehm",
-  "venue": "Don't remember…",
-  "year": "???"
-}
-```
+[arXiv](https://arxiv.org/abs/2512.13564) · [PDF](https://arxiv.org/pdf/2512.13564)
 
 # Education
 
-Write whatever you want here.
+## Fudan University
 
-# Teaching
+Graduate studies · Natural Language Processing
 
-Write whatever you want here.
+## Chongqing University
 
-# Community service
-
-Write whatever you want here.
+Bachelor's degree · Artificial Intelligence
