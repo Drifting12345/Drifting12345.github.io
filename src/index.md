@@ -1,11 +1,11 @@
 ---
 title: Basicpage template
-author: Your Name
-shortbio: Short bio
+author: ZHU FANGYI
+shortbio: Graduate student at Fudan University focusing on Natural Language Processing, with a bachelor’s degree in Artificial Intelligence from Chongqing University.
 description-meta: Short bio for meta-data
-og-url: https://basicpage.github.io
+og-url: https://Drifting12345.github.io
 location: Location, office
-email: noreply@noemail.com
+email: zhufangyi_0117@163.com
 clickable-email: false
 picture: img/profile.png
 picture-round: false
@@ -18,7 +18,7 @@ dblp: https://dblp.org/
 scholar: https://scholar.google.com/
 hal: https://hal.science/
 mastodon: https://lipn.info
-github: basicpage
+github: Drifting12345
 gitlab: gitlab
 bitbucket: bitbucket.com
 bluesky: https://bsky.app/
