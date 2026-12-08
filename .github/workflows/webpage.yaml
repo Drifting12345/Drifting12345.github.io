@@ -23,9 +23,6 @@ jobs:
     env:
       fail-fast: true
 
-    env:
-      fail-fast: true
-
     steps:
 
       - name: Checkout code
