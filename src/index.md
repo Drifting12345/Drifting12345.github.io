@@ -5,7 +5,9 @@ shortbio: Graduate Student · Fudan University
 research-focus: Natural Language Processing & AI Agents
 description-meta: Fangyi Zhu is a graduate student at Fudan University working on natural language processing, AI agents, and agent memory.
 og-url: https://drifting12345.github.io/
-email: zhufangyi_0117@163.com
+email:
+  - zhufangyi_0117@163.com
+  - 25213050535@m.fudan.edu.cn
 clickable-email: true
 side-by-side: true
 disable-dark-mode: true
